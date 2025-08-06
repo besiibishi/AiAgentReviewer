@@ -1,0 +1,25 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Chroma DB and other local data
+chrome_langchain_db/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# CSV or local data files
+realistic_restaurant_reviews.csv
+
+# VSCode config (optional)
+.vscode/
